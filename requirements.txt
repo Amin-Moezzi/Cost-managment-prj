@@ -1,4 +1,5 @@
 agent-detector==2.0.0
+alembic==1.20.1
 annotated-doc==0.0.5
 annotated-types==0.8.0
 anyio==4.15.1
@@ -19,9 +20,12 @@ httpx==0.28.1
 idna==3.19
 itsdangerous==2.2.0
 Jinja2==3.1.6
+Mako==1.4.3
 markdown-it-py==4.2.0
 MarkupSafe==3.0.3
 mdurl==0.1.2
+psycopg==3.3.9
+psycopg-binary==3.3.9
 pydantic==2.13.5
 pydantic-extra-types==2.11.1
 pydantic-settings==2.15.0
@@ -35,10 +39,12 @@ rich-toolkit==0.20.4
 rignore==0.8.1
 sentry-sdk==2.69.0
 shellingham==1.5.4
+SQLAlchemy==2.1.10
 starlette==1.6.0
 typer==0.27.2
 typing-inspection==0.4.4
 typing_extensions==4.16.0
+tzdata==2026.6
 urllib3==2.7.0
 uvicorn==0.52.4
 watchfiles==1.2.0
